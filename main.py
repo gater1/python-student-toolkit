@@ -3,12 +3,13 @@ import random
 def calculator():
     print("\n===== CALCULATOR =====")
 
-    try:
-        num1 = float(input("Enter first number: "))
-        num2 = float(input("Enter second number: "))
-    except ValueError:
-        print("Invalid input. Please enter numbers.")
-        return
+    while True:
+        try:
+            num1 = float(input("Enter first number: "))
+            num2 = float(input("Enter second number: "))
+            break
+        except ValueError:
+            print("Invalid input. Please enter numbers.")
 
     print("1. Addition")
     print("2. Subtraction")
