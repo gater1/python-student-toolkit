@@ -18,8 +18,5 @@ and a number guessing game.
 
 ## What I Learned
 
-[We will complete this section after finishing the GitHub workflow.]
-
 ## How to Clone
 
-[We will add the exact git clone command after testing it.]
