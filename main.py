@@ -55,14 +55,34 @@ def number_guessing_game():
 
 
 def main():
-    print("==============================")
-    print("     PYTHON STUDENT TOOLKIT")
-    print("==============================")
 
-    print("1. Calculator")
-    print("2. Temperature Converter")
-    print("3. Number Guessing Game")
-    print("4. Exit")
+    choice = ""
+
+
+    while choice != "4":
+        print("==============================")
+        print("     PYTHON STUDENT TOOLKIT")
+        print("==============================")
+
+        print("1. Calculator")
+        print("2. Temperature Converter")
+        print("3. Number Guessing Game")
+        print("4. Exit")
+
+        choice = input("Choose an option: ")
+
+        if choice == "1":
+            calculator()
+        elif choice == "2":
+            temperature_converter()
+        elif choice == "3":
+            number_guessing_game()
+        elif choice == "4":
+            print("Thanks for using Python Student Toolkit!")
+        else:
+            print("Invalid choice. Please try again.")
+
+        print()
 
 
 if __name__ == "__main__":
