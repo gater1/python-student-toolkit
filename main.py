@@ -1,3 +1,4 @@
+import random
 
 def calculator():
     print("\n===== CALCULATOR =====")
@@ -38,6 +39,19 @@ def temperature_converter():
     fahrenheit = (celsius * 9/5) + 32
 
     print("Temperature in Fahrenheit:", round(fahrenheit, 2))
+
+
+def number_guessing_game():
+    print("\n===== NUMBER GUESSING GAME =====")
+
+    secret_number = random.randint(1, 10)
+
+    guess = int(input("Guess a number between 1 and 10: "))
+
+    if guess == secret_number:
+        print("Congratulations! You guessed correctly!")
+    else:
+        print("Sorry! The correct number was", secret_number)
 
 
 def main():
