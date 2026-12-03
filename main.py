@@ -30,6 +30,16 @@ def calculator():
     print("Result:", round(result, 2))
 
 
+def temperature_converter():
+    print("\n===== TEMPERATURE CONVERTER =====")
+
+    celsius = float(input("Enter temperature in Celsius: "))
+
+    fahrenheit = (celsius * 9/5) + 32
+
+    print("Temperature in Fahrenheit:", round(fahrenheit, 2))
+
+
 def main():
     print("==============================")
     print("     PYTHON STUDENT TOOLKIT")
