@@ -4,7 +4,7 @@
 
 ## Project Description
 
-Python Student Toolkit is a simple collection of Python programs
+This program "Python Student Toolkit" is just a simple collection of Python programs
 designed to demonstrate basic programming concepts.
 
 The project includes a calculator, a temperature converter,

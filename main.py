@@ -1,3 +1,35 @@
+
+def calculator():
+    print("\n===== CALCULATOR =====")
+
+    num1 = float(input("Enter first number: "))
+    num2 = float(input("Enter second number: "))
+
+    print("1. Addition")
+    print("2. Subtraction")
+    print("3. Multiplication")
+    print("4. Division")
+
+    choice = input("Choose an operation: ")
+
+    if choice == "1":
+        result = num1 + num2
+    elif choice == "2":
+        result = num1 - num2
+    elif choice == "3":
+        result = num1 * num2
+    elif choice == "4":
+        if num2 == 0:
+            print("Cannot divide by zero.")
+            return
+        result = num1 / num2
+    else:
+        print("Invalid choice.")
+        return
+
+    print("Result:", round(result, 2))
+
+
 def main():
     print("==============================")
     print("     PYTHON STUDENT TOOLKIT")
@@ -9,4 +41,5 @@ def main():
     print("4. Exit")
 
 
-main()
+if __name__ == "__main__":
+    main()
